@@ -7,9 +7,9 @@
 > !j23o08S01
 
 - **3-HCB-BankOffice**
-> bankoffice
-> !pc01m10JT26
+bankoffice
+!pc01m10JT26
 
 - **4-HCB-BankPlace**
-> bankplace
-> !Ya01p10L08
+bankplace
+!Ya01p10L08
