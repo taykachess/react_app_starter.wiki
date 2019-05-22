@@ -1,7 +1,7 @@
 **URL** - https://os-3455.homecredit.ru/agent
 
 ## Sales channel (t_sales_channel) = 2-HCB
-### Salesl level (t_sales_channel_level)
+### Sales level (t_sales_channel_level)
 - **2-HCB-ContactCentre**
 > insurweb
 
