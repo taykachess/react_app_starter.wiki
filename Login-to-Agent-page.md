@@ -16,3 +16,10 @@
 > bankplace
 
 > !Ya01p10L08
+
+## Sales channel = 4-Brokers Kazan
+### Sales level
+- **7-BrokersKazan**
+> brokers
+
+> !KtdNjkcnjq28
