@@ -22,4 +22,4 @@ http://os-3455.homecredit.ru/insurance/flat?promocode=promohcfb1&hcfbagentid=myc
 13 | phdocgivecode | Код   подразделения, выдавшего паспорт.     Пример: 123-321 | Checkout | t_uni_source.tus_phdocgivecode | #64
 14 | phdocgivedate | Дата   выдачи документа     В формате DD.MM.YYYY | Checkout | t_uni_source.tus_phdocgivedate | #64
 15 | phcellphone | Мобильный   телефон страхователя.     10 цифр, начиная с 9. Пример: 9261234567 | Checkout | t_uni_source.tus_phcellphone | #64
-
+16 | subid | Уникальный номер клиента ХКФБ в программе лояльности "Польза" | Checkout, Prolong/Form | t_uni_source.tus_subid | #159
