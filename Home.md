@@ -8,3 +8,8 @@ https://app.swaggerhub.com/apis/HCAdvisoryServices6/Online_Insurance/1.1.1
 * 2200200111114591 05/2022 INTERNET EKVAYRING 426
 * 4809388889655340 05/2022 INTERNET EKVAYRING 195
 * 5570725111081379 05/2022 INTERNET EKVAYRING 415 с 3ds
+
+B2P test portal - https://test.best2pay.net/test/index
+> hcinsurance_wdg
+
+> 4UFAgqJ9
