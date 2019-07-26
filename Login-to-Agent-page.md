@@ -19,7 +19,7 @@
 
 ## Sales channel = 4-Brokers Kazan
 ### Sales level
-- **7-BrokersKazan**
+- **8-BrokersKazan**
 > brokers_kazan
 
 > !KtdNjkcnjQ28
