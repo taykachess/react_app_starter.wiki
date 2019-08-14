@@ -1,0 +1,43 @@
+## 1.	Standardní uzavření pojistky
+- **Testovací scénář 1:** Úspěšné uzavření pojistky přes /insurance/flat  /home /flat  /ourkidz  /cards
+    - Pro produkt flat se již realizuje v #188
+    - Pro ostatní produkty v #193
+- **Testovací scénář 2:** chybně zadané údaje platební karty:
+    - 1, až do přesměrování na stránku platební brány je proces shodný TS 1, pouze na stránce platební brány dojde k zadání neplatného CVC kódu. Např. 111	
+    - 2, klient musí být přesměrován na stránku typu final/fail
+    - 3, zde klikne na «Оплата»
+    - 4, je přesměrován na okno typu checking
+    - 5, od tohoto kroku nasimulovat část proces úspěšného zaplacení z TS1
+- **Testovací scénář 3:** okno typu checking a použití edit (редактировать), po kterém proběhne návrat na checkout. Po přechodu na checkout následně nasimulovat zbytek procesu úspěšného uzavření viz TS1. Možné doplnit přímo do TS1
+- **Testovací scénář 4:** okno typu SMS - prověřit opakované odeslání SMS kódu tlačítkem „Повторить“
+    - 1, klient dojde až do okna SMS analogicky TS1 
+    - 2, klikne na tlačítko „Повторить“. Testovací EP by měl vygenerovat novou SMS s kódem spolu s vytvořením nového záznamu v DB ve stavu 3
+    - 3, SMS kód vyplní a následně by mělo dojít k přesměrování na platební bránu. Možné podle potřeby doplnit do TS1
+- **Testovací scénář 5:** okno typu SMS - prověřit kliknutí na “отменить“
+    - 1, klient dojde až do okna SMS analogicky TS1
+    - 2, klikne na tlačítko “отменить“
+    - 3, dojde k návratu na ckecking
+    - 4, od tohoto kroku nasimulovat část procesu úspěšného zaplacení z TS1
+Možné podle potřeby doplnit do TS1
+
+## 2. Zaplacení pojistky přes /prolong/form
+- **Testovací scénář 1:**
+    - Úspěšné i neúspěšné uzavření již zrealizováno v issue #186,
+-	Do neúspěšného zaplacení ještě doplnit opětovné zaplacení
+    - 1, klient provede neúspěšné zaplacení Viz TS1
+    - 2, na stránce prolong/final/fail/ vybere tlačítko oplata
+    - 3, dojde k návratu na stránku /prolong/from kde musí mít předvyplněné původně zadáné údaje
+    - 4, klikne na «оплатить» a následně je třeba provést úspěšné zaplacení viz TS1
+
+## 3. Odeslání pojistky přes /getpolicy
+- **Testovací scénář 1:**
+    - 1, klient vyplní telefon, který vyplnil při uzavření pojistky
+    - 2, vyplní libovolný email (navrhuji požívat ten, na kterém se testuje uzavření pojistky)
+    - 3, klikne na „Подтвердить“
+    - 4, vloží SMS kód
+    - 5, klikne na „получитьполис“
+    - 6, zobrazí se mu text: НауказанныйВамиэлектронныйадрес <vyplněný email> отправленкомплектдокументовпоВашемудоговорустрахования.
+
+## 4.	Uzavření pojistky přes CallCentrum
+- **Testovací scénář 1:** Úspěšný průchod uzavření pojistky realizován v #74
+-	pro uživatele `brokers_kazan` doplnit alternativní úspěšný scénář doplněný o proces vyplněný SMS kódu po kliknutí na „Подписать“
