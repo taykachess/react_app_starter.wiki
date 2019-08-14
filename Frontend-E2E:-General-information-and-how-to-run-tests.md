@@ -2,7 +2,7 @@ To make end-to-end tests for various test scenarios [Cypress.io](https://cypress
 
 ## Folder structure
 
-All files related to tests are located in `frontend/cypress/integration` folder. Tests folder structure mimics folder structrure of FE app (`frontend/src/modules/agent` vs `frontend/cypress/integration/agent`). Test files ends with `.spec.js` suffix. Main Cypress configuration file is located in `frontend/cypress.json`.
+All files related to tests are located in `frontend/cypress/integration` folder. Tests folder structure mimics folder structrure of FE app (`frontend/src/modules/agent` vs `frontend/cypress/integration/agent`). Test files end with `.spec.js` suffix. Main Cypress configuration file is located in `frontend/cypress.json`.
 Many tests share same functionality. Because of the reusability `frontend/cypress/integration/_common_` folder exists. Following helpers are located in the folder:
 
 - assertions: common test assertions, for example `assertCorrectUrl` or `assertElementIsVisible`
@@ -41,7 +41,7 @@ TBD - will be integrated in docker image, tests are planned to be run on push to
 
 ## Useful links
 
-* Cypress homepage: [Cypress.io](https://cypress.io)
-* Tests dashboard: [dashboard.cypress.io](https://dashboard.cypress.io) (request @zadelak for access)
-* Cypress plugins: [docs.cypress.io/plugins](https://docs.cypress.io/plugins/index.html)
-* CI Setup: [docs.cypress.io](https://docs.cypress.io/guides/guides/continuous-integration.html#Setting-up-CI)
+- Cypress homepage: [Cypress.io](https://cypress.io)
+- Tests dashboard: [dashboard.cypress.io](https://dashboard.cypress.io) (request @zadelak for access)
+- Cypress plugins: [docs.cypress.io/plugins](https://docs.cypress.io/plugins/index.html)
+- CI Setup: [docs.cypress.io](https://docs.cypress.io/guides/guides/continuous-integration.html#Setting-up-CI)
