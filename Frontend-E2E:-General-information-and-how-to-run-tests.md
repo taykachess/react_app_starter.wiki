@@ -1,5 +1,3 @@
-# E2E Testing with Cypress.io
-
 To make end-to-end tests for various test scenarios [Cypress.io](https://cypress.io) testing framework is used. Docs can be found at: [docs.cypress.io](https://docs.cypress.io)
 
 ## Folder structure
