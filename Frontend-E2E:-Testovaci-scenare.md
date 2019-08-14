@@ -1,7 +1,7 @@
 ## 1.	Standardní uzavření pojistky
 - **Testovací scénář 1:** Úspěšné uzavření pojistky přes /insurance/flat  /home /flat  /ourkidz  /cards
-    - Pro produkt flat se již realizuje v #188
-    - Pro ostatní produkty v #193
+    - Pro produkt flat se již realizuje v [#188](https://github.com/HCInsuranceServices/RU_ONLINE/issues/188)
+    - Pro ostatní produkty v [#193](https://github.com/HCInsuranceServices/RU_ONLINE/issues/193)
 - **Testovací scénář 2:** chybně zadané údaje platební karty:
     - 1, až do přesměrování na stránku platební brány je proces shodný TS 1, pouze na stránce platební brány dojde k zadání neplatného CVC kódu. Např. 111	
     - 2, klient musí být přesměrován na stránku typu final/fail
@@ -22,7 +22,7 @@ Možné podle potřeby doplnit do TS1
 
 ## 2. Zaplacení pojistky přes /prolong/form
 - **Testovací scénář 1:**
-    - Úspěšné i neúspěšné uzavření již zrealizováno v issue #186,
+    - Úspěšné i neúspěšné uzavření již zrealizováno v [#186](https://github.com/HCInsuranceServices/RU_ONLINE/issues/186),
 -	Do neúspěšného zaplacení ještě doplnit opětovné zaplacení
     - 1, klient provede neúspěšné zaplacení Viz TS1
     - 2, na stránce prolong/final/fail/ vybere tlačítko oplata
@@ -39,5 +39,5 @@ Možné podle potřeby doplnit do TS1
     - 6, zobrazí se mu text: НауказанныйВамиэлектронныйадрес <vyplněný email> отправленкомплектдокументовпоВашемудоговорустрахования.
 
 ## 4.	Uzavření pojistky přes CallCentrum
-- **Testovací scénář 1:** Úspěšný průchod uzavření pojistky realizován v #74
+- **Testovací scénář 1:** Úspěšný průchod uzavření pojistky realizován v [#74](https://github.com/HCInsuranceServices/RU_ONLINE/issues/74)
 -	pro uživatele `brokers_kazan` doplnit alternativní úspěšný scénář doplněný o proces vyplněný SMS kódu po kliknutí na „Подписать“
