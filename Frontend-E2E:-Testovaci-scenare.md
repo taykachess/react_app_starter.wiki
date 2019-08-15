@@ -7,7 +7,7 @@
     - 2, klient musí být přesměrován na stránku typu final/fail
     - 3, zde klikne na «Оплата»
     - 4, je přesměrován na okno typu checking
-- **Testovací scénář 3:** okno typu checking a použití edit (редактировать), po kterém proběhne návrat na checkout. Po přechodu na checkout následně nasimulovat zbytek procesu úspěšného uzavření viz TS1. Možné doplnit přímo do TS1
+- **Testovací scénář 3:** okno typu checking a použití edit (редактировать), po kterém proběhne návrat na checkout. Po přechodu na checkout následně nasimulovat zbytek procesu úspěšného uzavření viz TS1. Možné doplnit přímo do TS1 (realizovane v ramci TS1)
 - **Testovací scénář 4:** okno typu SMS - prověřit opakované odeslání SMS kódu tlačítkem „Повторить“
     - 1, klient dojde až do okna SMS analogicky TS1 
     - 2, klikne na tlačítko „Повторить“. Testovací EP by měl vygenerovat novou SMS s kódem spolu s vytvořením nového záznamu v DB ve stavu 3
