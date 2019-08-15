@@ -2,17 +2,17 @@
 - **Testovací scénář 1:** Úspěšné uzavření pojistky přes /insurance/flat  /home /flat  /ourkidz  /cards
     - Pro produkt flat se již realizuje v [#188](https://github.com/HCInsuranceServices/RU_ONLINE/issues/188)
     - Pro ostatní produkty v [#193](https://github.com/HCInsuranceServices/RU_ONLINE/issues/193)
+    - okno typu checking a použití edit (редактировать), po kterém proběhne návrat na checkout. Po přechodu na checkout následně nasimulovat zbytek procesu úspěšného uzavření viz TS1.
 - **Testovací scénář 2:** chybně zadané údaje platební karty:
     - 1, až do přesměrování na stránku platební brány je proces shodný TS 1, pouze na stránce platební brány dojde k zadání neplatného CVC kódu. Např. 111	
     - 2, klient musí být přesměrován na stránku typu final/fail
     - 3, zde klikne na «Оплата»
     - 4, je přesměrován na okno typu checking
-- **Testovací scénář 3:** okno typu checking a použití edit (редактировать), po kterém proběhne návrat na checkout. Po přechodu na checkout následně nasimulovat zbytek procesu úspěšného uzavření viz TS1. Možné doplnit přímo do TS1 (realizovane v ramci TS1)
-- **Testovací scénář 4:** okno typu SMS - prověřit opakované odeslání SMS kódu tlačítkem „Повторить“
+- **Testovací scénář 3:** okno typu SMS - prověřit opakované odeslání SMS kódu tlačítkem „Повторить“
     - 1, klient dojde až do okna SMS analogicky TS1 
     - 2, klikne na tlačítko „Повторить“. Testovací EP by měl vygenerovat novou SMS s kódem spolu s vytvořením nového záznamu v DB ve stavu 3
     - 3, SMS kód vyplní a následně by mělo dojít k přesměrování na platební bránu. Možné podle potřeby doplnit do TS1
-- **Testovací scénář 5:** okno typu SMS - prověřit kliknutí na “отменить“
+- **Testovací scénář 4:** okno typu SMS - prověřit kliknutí na “отменить“
     - 1, klient dojde až do okna SMS analogicky TS1
     - 2, klikne na tlačítko “отменить“
     - 3, dojde k návratu na ckecking
