@@ -40,3 +40,17 @@ Možné podle potřeby doplnit do TS1
 ## 4.	Uzavření pojistky přes CallCentrum
 - **Testovací scénář 1:** Úspěšný průchod uzavření pojistky realizován v [#74](https://github.com/HCInsuranceServices/RU_ONLINE/issues/74)
 -	pro uživatele `brokers_kazan` doplnit alternativní úspěšný scénář doplněný o proces vyplněný SMS kódu po kliknutí na „Подписать“
+
+## 5.	Nahlášení škodné události Megafon přes /zabolel
+- **Testovací scénář 1:** Úspěšný průchod nahlášením škodné události
+(https://github.com/HCInsuranceServices/RU_ONLINE/issues/184)
+    - 1, klient vyplní všechny údaje ve formuláři
+    Pozn.:
+      * nevybírat checkboxy: являюсь самозанятым, являюсь безработным
+      * u "Способ получения страховой выплаты" vybrat druhou volbu "На мои банковский счёт по приложенным реквизитам" а 
+      vybrat soubor (prověřit jeho zobrazení v poli se seznamem souborů)
+      *  u "Прикрепите документы":vybrat dva soubory, prověřit jeho zobrazení v poli se seznamem souborů
+    - 2, klikne na „Подтвердить“
+    - 3, vloží SMS kód
+    - 4, klikne na „создать заявление“
+    - 5, zobrazí se mu text: Сообщение о страховом случае успешно создано и будет рассмотрено в течение пяти рабочих дней. Если нам потребуется дополнительная информация, с Вами свяжется специалист страховой компании. 
