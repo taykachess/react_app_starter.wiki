@@ -41,9 +41,9 @@ Možné podle potřeby doplnit do TS1
 - **Testovací scénář 1:** Úspěšný průchod uzavření pojistky realizován v [#74](https://github.com/HCInsuranceServices/RU_ONLINE/issues/74)
 -	pro uživatele `brokers_kazan` doplnit alternativní úspěšný scénář doplněný o proces vyplněný SMS kódu po kliknutí na „Подписать“
 -	ověření správné verze poslední stránky:
-      * pro uživatele `brokers_kazan` 
+      * pro uživatele `brokers_kazan` [Odkaz na obrázek](https://drive.google.com/open?id=13wqUV2o81Q0JvG_XXL1OHFd4UsELNYGM)
       
-      * pro uživatele `insurweb` 
+      * pro uživatele `insurweb` [Odkaz na obrázek](https://drive.google.com/open?id=1rB2nv4pExpSLSAGVpAiOtpYAoHIj9Po_)
 
 ## 5.	Nahlášení škodné události Megafon přes /zabolel
 - **Testovací scénář 1:** Úspěšný průchod nahlášením škodné události
