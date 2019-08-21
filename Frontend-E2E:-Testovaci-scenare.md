@@ -40,6 +40,7 @@ Možné podle potřeby doplnit do TS1
 ## 4.	Uzavření pojistky přes CallCentrum
 - **Testovací scénář 1:** Úspěšný průchod uzavření pojistky realizován v [#74](https://github.com/HCInsuranceServices/RU_ONLINE/issues/74)
 -	pro uživatele `brokers_kazan` doplnit alternativní úspěšný scénář doplněný o proces vyplněný SMS kódu po kliknutí na „Подписать“
+-	pro uživatele `brokers_kazan` doplnit alternativní úspěšný scénář doplněný o proces vyplněný SMS kódu po kliknutí na „Подписать“
 
 ## 5.	Nahlášení škodné události Megafon přes /zabolel
 - **Testovací scénář 1:** Úspěšný průchod nahlášením škodné události
