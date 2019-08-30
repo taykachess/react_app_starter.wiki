@@ -18,6 +18,24 @@
     - 3, dojde k návratu na ckecking
     - 4, od tohoto kroku nasimulovat část procesu úspěšného zaplacení z TS1
 Možné podle potřeby doplnit do TS1
+- testovat funkčnost validací:
+   - první sekce "Личные данные страхователя":  
+      - u polí se jménem a příjmením lze psát pouze v azbuce, hlášení: Используйте кириллицу
+      - pole s věkem osoby:
+         - musí být starší než 18 let, hlášení: Допустимый возраст не менее 18 лет
+         - nesmí být starší než 100 let, hlášení: Не заполнена дата рождения
+   - sekce "Контактные данные страхователя":
+      - správný formát čísla telefonu, chybně např. vyplnit 9993888777, hlášení: Некорректный формат номера телефона
+      - správný formát emailu, hlášení: Некорректный формат e-mail
+   - sekce "Паспортные данные страхователя":
+      - první pole s číslem dokladu osoby:
+           - nesmí obsahovat 10 stejných cifer, hlášení: Серия и номер паспорта не могут состоять из 10 одинаковых цифр
+           - délka přesně 10 cifer, hlášení: Серия и номер паспорта должны состоять из 10 цифр
+   - sekce "Адрес страхователя" А "Информация об объекте страхования":
+       - vyplněnost adresy až po číslo domu: např. chybně "г Москва, ул Правды", hlášení : Адрес должен быть заполнен с точностью до дома
+- prověření aktivnosti příznaku na shodnost adres pojistníka a pojištěného objektu    [screenshot](https://drive.google.com/open?id=1JVNgUC6G3jSYoQaCbFNlc7ESsmj8DHDt):
+   - pro flat: pokud není v první adrese vyplněno číslo bytu, nesmí být příznak u druhé adresy aktivní
+   - pro home: přesně naopak. příznak je aktivní pokud je pole s číslem bytu prázdné
 
 ## 2. Zaplacení pojistky přes /prolong/form
 - **Testovací scénář 1:**
@@ -27,6 +45,9 @@ Možné podle potřeby doplnit do TS1
     - 2, na stránce prolong/final/fail/ vybere tlačítko oplata
     - 3, dojde k návratu na stránku /prolong/from kde musí mít předvyplněné původně zadáné údaje
     - 4, klikne na «оплатить» a následně je třeba provést úspěšné zaplacení viz TS1
+- testovat funkčnost validací:
+    - první pole s číslem smlouvy: přesně 10 cifer, hlášení: Номер полиса должен состоять из 10 цифр
+    - druhé pole s částkou: částka nesmí být větší než 15000, hlášení: Сумма одного платежа не должна превышать 15000 рублей
 
 ## 3. Odeslání pojistky přes /getpolicy
 - **Testovací scénář 1:**
@@ -36,6 +57,10 @@ Možné podle potřeby doplnit do TS1
     - 4, vloží SMS kód
     - 5, klikne na „получитьполис“
     - 6, zobrazí se mu text: НауказанныйВамиэлектронныйадрес <vyplněný email> отправленкомплектдокументовпоВашемудоговорустрахования.
+- testovat funkčnost validací:
+    - vložení neexistujícího čísla, které není na MW: např. 9993322322, po kliknutí na "Подтвердить" se pod polem s telefonem zobrazí "Номер телефона не найден" 
+    - kontrola na formát emailu, hlášení :Некорректный формат e-mail
+    - vložení špatného SMS kódu, pod polem s SMS se zobrazí hlášení : Введён некорректный код подтверждения
 
 ## 4.	Uzavření pojistky přes CallCentrum
 - **Testovací scénář 1:** Úspěšný průchod uzavření pojistky realizován v [#74](https://github.com/HCInsuranceServices/RU_ONLINE/issues/74)
@@ -44,7 +69,9 @@ Možné podle potřeby doplnit do TS1
       * pro uživatele `brokers_kazan` [Odkaz na obrázek](https://drive.google.com/open?id=13wqUV2o81Q0JvG_XXL1OHFd4UsELNYGM)
       
       * pro uživatele `insurweb` [Odkaz na obrázek](https://drive.google.com/open?id=1rB2nv4pExpSLSAGVpAiOtpYAoHIj9Po_)
-
+- testovat funkčnost validací:
+    - po přihlášení, ještě před vyplněním čísla agenta, pokud kliknu u jedné z variant produktu na "Оформить", musí se zobrazit v horní části hlášení "Необходимо указать табельный номер"
+   
 ## 5.	Nahlášení škodné události Megafon přes /zabolel
 - **Testovací scénář 1:** Úspěšný průchod nahlášením škodné události
 (https://github.com/HCInsuranceServices/RU_ONLINE/issues/184)
@@ -58,3 +85,8 @@ Možné podle potřeby doplnit do TS1
     - 3, vloží SMS kód
     - 4, klikne na „создать заявление“
     - 5, zobrazí se mu text: Сообщение о страховом случае успешно создано и будет рассмотрено в течение пяти рабочих дней. Если нам потребуется дополнительная информация, с Вами свяжется специалист страховой компании. 
+- testovat funkčnost validací:
+    - pole s datem narození: osoba musí být starší 18 let, hlášení: Допустимый возраст не менее 18 лет
+    - délka trvání nemocenské v sekci "Информация о страховом случае": zadaný interval nesmí být větší než 21 dní, hlášení : Период временной нетрудоспособности превышает 21 день. Заявление и комплект документов необходимо направить почтовым отправлением.
+    - vložení neexistujícího čísla, které není na MW: např. 9993322322, po kliknutí na "Подтвердить" se pod polem s telefonem zobrazí "Номер телефона не найден" 
+    - vložení špatného SMS kódu, pod polem s SMS se zobrazí hlášení : Введён некорректный код подтверждения
