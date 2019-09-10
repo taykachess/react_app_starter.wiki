@@ -25,7 +25,7 @@ Možné podle potřeby doplnit do TS1
          - musí být starší než 18 let, hlášení: Допустимый возраст не менее 18 лет
          - nesmí být starší než 100 let, hlášení: Не заполнена дата рождения
    - sekce "Контактные данные страхователя":
-      - správný formát čísla telefonu, chybně např. vyplnit 9993888777, hlášení: Некорректный формат номера телефона
+      - správný formát čísla telefonu, chybně např. vyplnit 1993888777, hlášení: Некорректный формат номера телефона
       - správný formát emailu, hlášení: Некорректный формат e-mail
    - sekce "Паспортные данные страхователя":
       - první pole s číslem dokladu osoby:
