@@ -1,6 +1,6 @@
 # Products: Frame contracts and Goods
 
-- t_goods_framecontr - relations FrameContracts RPN and GoodsID InPlat
+- `t_goods_framecontr` - relations FrameContracts RPN and GoodsID InPlat
 
 
 env | tfr_id | tfr_number | goods_id | Initiation from | SMS to start on 7522 | SMS to stop on 7522 | Comments
@@ -18,7 +18,7 @@ prod | 488 | MF-KID-003 | 385 | page /deti-ftm | старт фтмдети | с�
 
 # Access
 ## Endpoints
-- Access to HCI endpoints only from IP 185.20.78.0/24 (InPlat).
+- Access to HCI endpoints `/backend/rest/inplat` only from IP 185.20.78.0/24 (InPlat).
 
 env | InPlat Endpoin | HCI Endpoint | comments
 -- | -- | -- | --
@@ -28,7 +28,7 @@ pre-prod |   | https://www.preprod.hcinsurance.ru/backend/rest/inplat | not use
 prod | https://subscribe.inplat.ru/ | https://www.hcinsurance.ru/backend/rest/inplat |  
 
 ## Page hcinsurance.ru/deti-ftm
-- Page /deti-ftm used in CallCenter MegaFon for subsribing users whisout SMS-confirmation.
+- Page `/deti-ftm` used in CallCenter MegaFon for subsribing users whisout SMS-confirmation.
 - Access to page on prod env only from IP HCI and MegaFon CallCenter 
 
 Name | IP
