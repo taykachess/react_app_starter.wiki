@@ -2,16 +2,18 @@
 
 - t_goods_framecontr - relations FrameContracts RPN and GoodsID InPlat
 
-env | FrameContract -   ID | FrameContract -   name | Goods_id | Comments
--- | -- | -- | -- | --
-dev | 359 | MF-ILL-001 | 120 |  
-test | 359 | MF-ILL-001 | 123 |  
-test | 369 | MF-KID-001 | 124 |  
-pre-prod |   |   |   | not used
-prod | 359 | MF-ILL-001 | 307 | SMS initiation
-prod | 369 | MF-KID-001 | 310 | SMS initiation
-prod | 385 | MF-ILL-002 | 319 | initiation from the   page /list
-prod | 386 | MF-KID-002 | 318  | initiation from the   page /deti
+env | tfr_id | tfr_number | goods_id | Initiation from | SMS to 7522 | Comments
+-- | -- | -- | -- | -- | -- | --
+dev | 359 | MF-ILL-001 | 120 |   |   |  
+test | 359 | MF-ILL-001 | 123 |   | -start   hcredit1     -stop hcredit1 |  
+test | 369 | MF-KID-001 | 124 |   | -start   hcredit2     -stop hcredit2 |  
+test | 488 | MF-KID-003 | 131 |   | -start   hcredit3     -stop hcredit3 | Subscription   without SMS confirmation
+pre-prod |   |   |   |   |   | Not used
+prod | 359 | MF-ILL-001 | 307 | SMS | старт   лист     стоп болетьвыгодно |  
+prod | 369 | MF-KID-001 | 310 | SMS | старт   дети     стоп нашидети |  
+prod | 385 | MF-ILL-002 | 319 | page   /list | старт   листик     стоп болетьвыгодно | Also   used from InPlat landings whis user's MSISDN (HTTP Header Enrichment).     http://list.hcinsurance.ru
+prod | 386 | MF-KID-002 | 318 | page   /deti | старт   детки     стоп нашидети | Also   used from InPlat landings whis user's MSISDN (HTTP Header Enrichment).     http://deti.hcinsurance.ru
+prod | 488 | MF-KID-003 | 385 | page /deti-ftm | старт фтмдети     стоп нашидети | Subscription   without SMS confirmation. Used in MegaFon CallCenter
 
 # Access
 ## Endpoints
