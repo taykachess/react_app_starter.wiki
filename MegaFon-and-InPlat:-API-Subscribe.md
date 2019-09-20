@@ -28,7 +28,7 @@ pre-prod |   | https://www.preprod.hcinsurance.ru/backend/rest/inplat | not use
 prod | https://subscribe.inplat.ru/ | https://www.hcinsurance.ru/backend/rest/inplat |  
 
 ## Page hcinsurance.ru/deti-ftm
-- Page `/deti-ftm` used in CallCenter MegaFon for subsribing users whisout SMS-confirmation.
+- Page `/deti-ftm` used in CallCenter MegaFon for subsribing users without SMS-confirmation.
 - Access to page on prod env only from IP HCI and MegaFon CallCenter 
 
 Name | IP
