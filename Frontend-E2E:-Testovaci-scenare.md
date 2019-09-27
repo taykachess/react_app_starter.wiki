@@ -73,9 +73,12 @@ Možné podle potřeby doplnit do TS1
     - po přihlášení, ještě před vyplněním čísla agenta, pokud kliknu u jedné z variant produktu na "Оформить", musí se zobrazit v horní části hlášení "Необходимо указать табельный номер"
 
 - **Testovací scénář 2** Filtr historie prodeje - záložka История продаж na stránce /agent
-   - uživatel se přihlásí a uvede v polí číslo agenta lfdfqjnxtn - systém vráti výslednou sadu pro celý kanál (ani jedná hodnota v poli tus_hcfbagentid nerovná se hodnotě lfdfqjnxtn) a zobrazí je na záložce История продаж ;
-   - uživatel se přihlásí jako broker_kazan a uvede v polí číslo agenta 123, v poli filtru vymaže všechny datumy a spustí filtr - systém vrátí výslednou sadu jenom s tus_hcfbagentid = 123
-
+   - uživatel se přihlásí (libovolný login) a uvede v polí číslo agenta lfdfqjnxtn 
+   - systém vrátí výslednou sadu pro celý kanál (ani jedná hodnota v poli tus_hcfbagentid nerovná se hodnotě lfdfqjnxtn) 
+     a zobrazí je na záložce История продаж ; 
+   - provede se odhlášení tlačítkem pro odhlášení v pravém horním rohu
+   - následně se uživatel se přihlásí jako broker_kazan a uvede v polí číslo agenta 123, v poli filtru vymaže všechny datumy a spustí filtr - systém vrátí výslednou sadu jenom s tus_hcfbagentid = 123
+      
 ## 5.	Nahlášení škodné události Megafon přes /zabolel
 - **Testovací scénář 1:** Úspěšný průchod nahlášením škodné události
 (https://github.com/HCInsuranceServices/RU_ONLINE/issues/184)
