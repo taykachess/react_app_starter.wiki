@@ -1,0 +1,12 @@
+## 3. Odeslání pojistky přes /getpolicy
+- **Testovací scénář 1:**
+    - 1, klient vyplní telefon, který vyplnil při uzavření pojistky
+    - 2, vyplní libovolný email (navrhuji požívat ten, na kterém se testuje uzavření pojistky)
+    - 3, klikne na „Подтвердить“
+    - 4, vloží SMS kód
+    - 5, klikne na „получитьполис“
+    - 6, zobrazí se mu text: НауказанныйВамиэлектронныйадрес <vyplněný email> отправленкомплектдокументовпоВашемудоговорустрахования.
+- testovat funkčnost validací:
+    - vložení neexistujícího čísla, které není na MW: např. 9993322322, po kliknutí na "Подтвердить" se pod polem s telefonem zobrazí "Номер телефона не найден" 
+    - kontrola na formát emailu, hlášení :Некорректный формат e-mail
+    - vložení špatného SMS kódu, pod polem s SMS se zobrazí hlášení : Введён некорректный код подтверждения
