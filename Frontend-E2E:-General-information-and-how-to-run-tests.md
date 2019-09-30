@@ -33,7 +33,12 @@ Many tests share same functionality. Because of the reusability `frontend/cypres
 
 ## Testing scenarios
 
-see [wiki page for test scenarios](https://github.com/HCInsuranceServices/RU_ONLINE/wiki/Frontend-E2E:-Testovaci-scenare)
+- [Standard enclosing of contract](https://github.com/HCInsuranceServices/RU_ONLINE/wiki/FE-Test-Scenarios:-1_Standard-enclosing-of-contract)
+- [Payment of contarct by prolong form](https://github.com/HCInsuranceServices/RU_ONLINE/wiki/FE-Test-Scenarios:-2_Payment-of-contarct-by-prolong-form)
+- [Sending of policy copy by getpolicy](https://github.com/HCInsuranceServices/RU_ONLINE/wiki/FE-Test-Scenarios:-3_Sending-of-policy-copy-by-getpolicy)
+- [Enclosing and reports of "agent" (CallCenter) funcionality](https://github.com/HCInsuranceServices/RU_ONLINE/wiki/FE-Test-Scenarios:-4_Enclosing-and-reports-of-%22agent%22-(CallCenter)-funcionality)
+- [Claim form](https://github.com/HCInsuranceServices/RU_ONLINE/wiki/FE-Test-Scenarios:-5_Claim-form)
+
 
 ## CI Integration
 
