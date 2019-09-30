@@ -1,0 +1,11 @@
+## 2. Zaplacení pojistky přes /prolong/form
+- **Testovací scénář 1:**
+    - Úspěšné i neúspěšné uzavření již zrealizováno v [#186](https://github.com/HCInsuranceServices/RU_ONLINE/issues/186),
+-	Do neúspěšného zaplacení ještě doplnit opětovné zaplacení
+    - 1, klient provede neúspěšné zaplacení Viz TS1
+    - 2, na stránce prolong/final/fail/ vybere tlačítko oplata
+    - 3, dojde k návratu na stránku /prolong/from kde musí mít předvyplněné původně zadáné údaje
+    - 4, klikne na «оплатить» a následně je třeba provést úspěšné zaplacení viz TS1
+- testovat funkčnost validací:
+    - první pole s číslem smlouvy: přesně 10 cifer, hlášení: Номер полиса должен состоять из 10 цифр
+    - druhé pole s částkou: částka nesmí být větší než 15000, hlášení: Сумма одного платежа не должна превышать 15000 рублей
