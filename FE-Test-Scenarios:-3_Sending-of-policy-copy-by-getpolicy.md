@@ -1,5 +1,5 @@
 ## 3. Odeslání pojistky přes /getpolicy
-- **Testovací scénář 1:**
+- **Testovací scénář 1:** [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/get-policy/01-getpolicy-successful-policy-request.spec.js)
     - 1, klient vyplní telefon, který vyplnil při uzavření pojistky
     - 2, vyplní libovolný email (navrhuji požívat ten, na kterém se testuje uzavření pojistky)
     - 3, klikne na „Подтвердить“
@@ -7,6 +7,6 @@
     - 5, klikne na „получитьполис“
     - 6, zobrazí se mu text: НауказанныйВамиэлектронныйадрес <vyplněný email> отправленкомплектдокументовпоВашемудоговорустрахования.
 - testovat funkčnost validací:
-    - vložení neexistujícího čísla, které není na MW: např. 9993322322, po kliknutí na "Подтвердить" se pod polem s telefonem zobrazí "Номер телефона не найден" 
-    - kontrola na formát emailu, hlášení :Некорректный формат e-mail
-    - vložení špatného SMS kódu, pod polem s SMS se zobrazí hlášení : Введён некорректный код подтверждения
+    - vložení neexistujícího čísla, které není na MW: např. 9993322322, po kliknutí na "Подтвердить" se pod polem s telefonem zobrazí "Номер телефона не найден" [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/get-policy/02-getpolicy-form-validations.spec.js#L21)
+    - kontrola na formát emailu, hlášení :Некорректный формат e-mail [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/get-policy/02-getpolicy-form-validations.spec.js#L12)
+    - vložení špatného SMS kódu, pod polem s SMS se zobrazí hlášení : Введён некорректный код подтверждения [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/get-policy/02-getpolicy-form-validations.spec.js#L32)
