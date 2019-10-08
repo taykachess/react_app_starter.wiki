@@ -9,11 +9,11 @@
     - 2, klient musí být přesměrován na stránku typu final/fail
     - 3, zde klikne na «Оплата»
     - 4, je přesměrován na okno typu checking
-- **Testovací scénář 3:** okno typu SMS - prověřit opakované odeslání SMS kódu tlačítkem „Повторить“
+- **Testovací scénář 3:** okno typu SMS - prověřit opakované odeslání SMS kódu tlačítkem „Повторить“ [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/family/03-family-checking-request-new-sms.spec.js)
     - 1, klient dojde až do okna SMS analogicky TS1 
     - 2, klikne na tlačítko „Повторить“. Testovací EP by měl vygenerovat novou SMS s kódem spolu s vytvořením nového záznamu v DB ve stavu 3
     - 3, SMS kód vyplní a následně by mělo dojít k přesměrování na platební bránu. Možné podle potřeby doplnit do TS1
-- **Testovací scénář 4:** okno typu SMS - prověřit kliknutí na “отменить“
+- **Testovací scénář 4:** okno typu SMS - prověřit kliknutí na “отменить“ [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/01-flat-successful-payment.spec.js#L58)
     - 1, klient dojde až do okna SMS analogicky TS1
     - 2, klikne na tlačítko “отменить“
     - 3, dojde k návratu na ckecking
@@ -21,20 +21,20 @@
 Možné podle potřeby doplnit do TS1
 - testovat funkčnost validací:
    - první sekce "Личные данные страхователя":  
-      - u polí se jménem a příjmením lze psát pouze v azbuce, hlášení: Используйте кириллицу
+      - u polí se jménem a příjmením lze psát pouze v azbuce, hlášení: Используйте кириллицу [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/03-flat-form-validations.spec.js#L11) [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/03-flat-form-validations.spec.js#L18)
       - pole s věkem osoby:
-         - musí být starší než 18 let, hlášení: Допустимый возраст не менее 18 лет
-         - nesmí být starší než 100 let, hlášení: Не заполнена дата рождения
+         - musí být starší než 18 let, hlášení: Допустимый возраст не менее 18 лет [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/03-flat-form-validations.spec.js#L25)
+         - nesmí být starší než 100 let, hlášení: Не заполнена дата рождения [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/03-flat-form-validations.spec.js#L34)
    - sekce "Контактные данные страхователя":
-      - správný formát čísla telefonu, chybně např. vyplnit 1993888777, hlášení: Некорректный формат номера телефона
-      - správný formát emailu, hlášení: Некорректный формат e-mail
+      - správný formát čísla telefonu, chybně např. vyplnit 1993888777, hlášení: Некорректный формат номера телефона [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/03-flat-form-validations.spec.js#L47)
+      - správný formát emailu, hlášení: Некорректный формат e-mail [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/03-flat-form-validations.spec.js#L61)
    - sekce "Паспортные данные страхователя":
       - první pole s číslem dokladu osoby:
-           - nesmí obsahovat 10 stejných cifer, hlášení: Серия и номер паспорта не могут состоять из 10 одинаковых цифр
-           - délka přesně 10 cifer, hlášení: Серия и номер паспорта должны состоять из 10 цифр
+           - nesmí obsahovat 10 stejných cifer, hlášení: Серия и номер паспорта не могут состоять из 10 одинаковых цифр [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/03-flat-form-validations.spec.js#L68)
+           - délka přesně 10 cifer, hlášení: Серия и номер паспорта должны состоять из 10 цифр [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/03-flat-form-validations.spec.js#L75)
    - sekce "Адрес страхователя" А "Информация об объекте страхования":
-       - vyplněnost adresy až po číslo domu: např. chybně "г Москва, ул Правды", hlášení : Адрес должен быть заполнен с точностью до дома
+       - vyplněnost adresy až po číslo domu: např. chybně "г Москва, ул Правды", hlášení : Адрес должен быть заполнен с точностью до дома [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/03-flat-form-validations.spec.js#L84)
 - prověření aktivnosti příznaku na shodnost adres pojistníka a pojištěného objektu    [screenshot](https://drive.google.com/open?id=1JVNgUC6G3jSYoQaCbFNlc7ESsmj8DHDt):
-   - pro flat: pokud není v první adrese vyplněno číslo bytu, nesmí být příznak u druhé adresy aktivní
-   - pro home: přesně naopak. příznak je aktivní pokud je pole s číslem bytu prázdné
+   - pro flat: pokud není v první adrese vyplněno číslo bytu, nesmí být příznak u druhé adresy aktivní [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/03-flat-form-validations.spec.js#L93)
+   - pro home: přesně naopak. příznak je aktivní pokud je pole s číslem bytu prázdné [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/home/03-home-form-validations.spec.js#L10)
 
