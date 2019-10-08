@@ -1,6 +1,6 @@
 ## 5.	Nahlášení škodné události Megafon přes /zabolel
 - **Testovací scénář 1:** Úspěšný průchod nahlášením škodné události
-(https://github.com/HCInsuranceServices/RU_ONLINE/issues/184)
+(https://github.com/HCInsuranceServices/RU_ONLINE/issues/184) [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/megafon/zabolel/01-zabolel-successful-submit.spec.js)
     - 1, klient vyplní všechny údaje ve formuláři
     Pozn.:
       * nevybírat checkboxy: являюсь самозанятым, являюсь безработным
@@ -12,7 +12,7 @@
     - 4, klikne na „создать заявление“
     - 5, zobrazí se mu text: Сообщение о страховом случае успешно создано и будет рассмотрено в течение пяти рабочих дней. Если нам потребуется дополнительная информация, с Вами свяжется специалист страховой компании. 
 - testovat funkčnost validací:
-    - pole s datem narození: osoba musí být starší 18 let, hlášení: Допустимый возраст не менее 18 лет
-    - délka trvání nemocenské v sekci "Информация о страховом случае": zadaný interval nesmí být větší než 21 dní, hlášení : Период временной нетрудоспособности превышает 21 день. Заявление и комплект документов необходимо направить почтовым отправлением.
-    - vložení neexistujícího čísla, které není na MW: např. 9993322322, po kliknutí na "Подтвердить" se pod polem s telefonem zobrazí "Номер телефона не найден" 
-    - vložení špatného SMS kódu, pod polem s SMS se zobrazí hlášení : Введён некорректный код подтверждения
+    - pole s datem narození: osoba musí být starší 18 let, hlášení: Допустимый возраст не менее 18 лет [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/megafon/zabolel/02-zabolel-form-validations.spec.js#L13)
+    - délka trvání nemocenské v sekci "Информация о страховом случае": zadaný interval nesmí být větší než 21 dní, hlášení : Период временной нетрудоспособности превышает 21 день. Заявление и комплект документов необходимо направить почтовым отправлением. [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/megafon/zabolel/02-zabolel-form-validations.spec.js#L23)
+    - vložení neexistujícího čísla, které není na MW: např. 9993322322, po kliknutí na "Подтвердить" se pod polem s telefonem zobrazí "Номер телефона не найден" [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/megafon/zabolel/02-zabolel-form-validations.spec.js#L40)
+    - vložení špatného SMS kódu, pod polem s SMS se zobrazí hlášení : Введён некорректный код подтверждения [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/megafon/zabolel/02-zabolel-form-validations.spec.js#L57)
