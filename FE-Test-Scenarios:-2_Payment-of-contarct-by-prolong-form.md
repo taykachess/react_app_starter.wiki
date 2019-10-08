@@ -1,11 +1,11 @@
 ## 2. Zaplacení pojistky přes /prolong/form
 - **Testovací scénář 1:**
-    - Úspěšné i neúspěšné uzavření již zrealizováno v [#186](https://github.com/HCInsuranceServices/RU_ONLINE/issues/186),
--	Do neúspěšného zaplacení ještě doplnit opětovné zaplacení
+    - Úspěšné i neúspěšné uzavření již zrealizováno v [#186](https://github.com/HCInsuranceServices/RU_ONLINE/issues/186) [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/prolong/01-prolong-successful-payment.spec.js "Successful") [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/prolong/02-prolong-failed-payment.spec.js "Failed")
+-	Do neúspěšného zaplacení ještě doplnit opětovné zaplacení [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/prolong/03-prolong-successful-payment-after-failed-payment.spec.js)
     - 1, klient provede neúspěšné zaplacení Viz TS1
     - 2, na stránce prolong/final/fail/ vybere tlačítko oplata
     - 3, dojde k návratu na stránku /prolong/from kde musí mít předvyplněné původně zadáné údaje
     - 4, klikne na «оплатить» a následně je třeba provést úspěšné zaplacení viz TS1
 - testovat funkčnost validací:
-    - první pole s číslem smlouvy: přesně 10 cifer, hlášení: Номер полиса должен состоять из 10 цифр
-    - druhé pole s částkou: částka nesmí být větší než 15000, hlášení: Сумма одного платежа не должна превышать 15000 рублей
+    - první pole s číslem smlouvy: přesně 10 cifer, hlášení: Номер полиса должен состоять из 10 цифр [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/prolong/04-prolong-form-validations.spec.js#L11)
+    - druhé pole s částkou: částka nesmí být větší než 15000, hlášení: Сумма одного платежа не должна превышать 15000 рублей [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/prolong/04-prolong-form-validations.spec.js#L20)
