@@ -1,5 +1,5 @@
 Časy spouštění synchronizací:
-BE:
+BE - MW:
 - Data sender (Web Service) : */1 min.
 - File updater (Web Service) : */6 min.
 - Import from MW (db connection) : 5-23 hod., */15 min.
