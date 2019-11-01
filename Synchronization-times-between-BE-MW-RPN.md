@@ -7,7 +7,7 @@ BE - MW:
 
 MW:
 -	RPN-MW: 
-o	Podle profilu zde: C:\Program Files\glassfish4\glassfish\domains\domain1\applications\online-mw-dev\META-INF\maven\eu.hcis.online\online-mw
+o	Podle profilu zde: C:\Program Files\glassfish4\glassfish\domains\domain1\applications\online-mw\META-INF\maven\eu.hcis.online\online-mw
 - PDF creator : hned po příjmu dat z BE, dále */10 min.
 - Mail sender : hned po PDF, dále */15 min.
 - File updater (z RPN1) : */6 min.
