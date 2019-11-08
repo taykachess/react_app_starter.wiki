@@ -22,9 +22,9 @@ prod | 488 | MF-KID-003 | 385 | page /deti-ftm | старт фтмдети | с�
 
 env | InPlat Endpoin | HCI Endpoint | comments
 -- | -- | -- | --
-dev | https://subscribe-demo.inplat.ru/ |  https://82.204.206.158:10043/backend/rest/inplat | not used
-test | https://subscribe-demo.inplat.ru/ | https://www.testprod.hcinsurance.ru/backend/rest/inplat |  
-pre-prod |   | https://www.preprod.hcinsurance.ru/backend/rest/inplat | not used
+dev | https://subscribe-demo.inplat.ru/ |  http://82.204.206.158:10043/backend/rest/inplat | not used
+test | https://subscribe-demo.inplat.ru/ | http://www.testprod.hcinsurance.ru/backend/rest/inplat |  
+pre-prod |   | http://www.preprod.hcinsurance.ru/backend/rest/inplat | not used
 prod | https://subscribe.inplat.ru/ | https://www.hcinsurance.ru/backend/rest/inplat |  
 
 ## Page hcinsurance.ru/deti-ftm
