@@ -1,17 +1,49 @@
-Časy spouštění synchronizací:
-BE - MW:
-- Data sender (Web Service) : */1 min.
-- File updater (Web Service) : */6 min.
-- Import from MW (db connection) : 5-23 hod., */15 min.
-- Export to MW (db connection) : 5-23 hod., */12 min.
+##### prod
+* pdf (*/10)
+* mail (*/15)
+* fx (*/6) -> import
+* tx ()
+* fi (*/5)
+* import () -> tx
+* export (6,8,10,12,14,16,18,20) -> import
+* prolongation (7)
+* lkimport (4:21)
+* blc (3:33)
+* ntfbelog (*/7)
 
-MW:
--	RPN-MW: 
-o	Podle profilu zde: C:\Program Files\glassfish4\glassfish\domains\domain1\applications\online-mw\META-INF\maven\eu.hcis.online\online-mw
-- PDF creator : hned po příjmu dat z BE, dále */10 min.
-- Mail sender : hned po PDF, dále */15 min.
-- File updater (z RPN1) : */6 min.
-- File import (promo kódy) : */5 min.
-- Export to RPN1 (sekce export): 6,17 hod. (prod) 
-- Import from RPN1 : hned po exportu do RPN1
-- Prolongation from RPN1 : 7 hod.
+##### preprod
+* pdf (*/10)
+* mail (*/15)
+* fx (false) -> import
+* tx (false)
+* fi (false)
+* import () -> tx
+* export (7,9,11,13,15,17,19) -> import
+* prolongation (9)
+* lkimport (3:37)
+* blc (3:33)
+* ntfbelog (*/7)
+##### test
+* pdf (*/10)
+* mail (*/15)
+* fx (*/6) -> import
+* tx ()
+* fi (*/5)
+* import () -> tx
+* export (8-21:*/12) -> import
+* prolongation (10,12,14)
+* lkimport (*:21,51)
+* blc (3:33)
+* ntfbelog (*/7)
+##### dev
+* pdf (*/10)
+* mail (*/15)
+* fx (false) -> import
+* tx (false)
+* fi (false)
+* import () -> tx
+* export (8-21:*/15) -> import
+* prolongation ((10,12,14):30)
+* lkimport (*/11)
+* blc (3:33)
+* ntfbelog (*/7)
