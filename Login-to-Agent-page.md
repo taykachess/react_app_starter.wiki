@@ -23,3 +23,10 @@
 > brokers_kazan
 
 > !KtdNjkcnjQ28
+
+## Sales channel = 5-Sovcombank
+### Sales level
+- **10-Sovcombank**
+> sovcombank
+
+> !JHe649hrk73
