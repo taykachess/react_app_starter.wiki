@@ -12,4 +12,4 @@ https://app.swaggerhub.com/apis/HCAdvisoryServices6/Online_Insurance/1.1.1
 B2P test portal - https://test.best2pay.net/test/index
 > hcinsurance_wdg
 
-> 4UFAgqJ2
+> 4UFAgqJ3
