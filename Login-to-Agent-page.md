@@ -30,3 +30,10 @@
 > sovcombank
 
 > !JHe649hrk73
+
+## Sales channel = 6-Smarter
+### Sales level
+- **11-Smarter**
+> smarter
+
+> TTgQET5LyS
