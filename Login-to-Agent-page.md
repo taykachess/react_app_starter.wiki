@@ -37,3 +37,17 @@
 > smarter
 
 > TTgQET5LyS
+
+## Sales channel = 7-iCenter
+### Sales level
+- **12-iCenter**
+> icenter
+
+> !Dup8Yg1j90
+
+## Sales channel = 8-knopka24
+### Sales level
+- **13-knopka24**
+> knopka24
+
+> 3Zynl87x?J
