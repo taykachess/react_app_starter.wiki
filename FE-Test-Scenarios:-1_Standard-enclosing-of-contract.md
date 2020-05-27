@@ -9,15 +9,15 @@
     - 2, klient musí být přesměrován na stránku typu final/fail
     - 3, zde klikne na «Оплата»
     - 4, je přesměrován na okno typu checkout
-- ~~**Testovací scénář 3:** okno typu SMS - prověřit opakované odeslání SMS kódu tlačítkem „Повторить“ [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/family/03-family-checking-request-new-sms.spec.js)
+- <del>**Testovací scénář 3:**~~ okno typu SMS - prověřit opakované odeslání SMS kódu tlačítkem „Повторить“ [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/family/03-family-checking-request-new-sms.spec.js)
     - 1, klient dojde až do okna SMS analogicky TS1 
     - 2, klikne na tlačítko „Повторить“. Testovací EP by měl vygenerovat novou SMS s kódem spolu s vytvořením nového záznamu v DB ve stavu 3
-    - 3, SMS kód vyplní a následně by mělo dojít k přesměrování na platební bránu. Možné podle potřeby doplnit do TS1~~
-- ~~**Testovací scénář 4:** okno typu SMS - prověřit kliknutí na “отменить“ [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/01-flat-successful-payment.spec.js#L58)
+    - 3, SMS kód vyplní a následně by mělo dojít k přesměrování na platební bránu. Možné podle potřeby doplnit do TS1</del>
+- <del>**Testovací scénář 4:** okno typu SMS - prověřit kliknutí na “отменить“ [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/01-flat-successful-payment.spec.js#L58)
     - 1, klient dojde až do okna SMS analogicky TS1
     - 2, klikne na tlačítko “отменить“
     - 3, dojde k návratu na ckecking
-    - 4, od tohoto kroku nasimulovat část procesu úspěšného zaplacení z TS1~~
+    - 4, od tohoto kroku nasimulovat část procesu úspěšného zaplacení z TS1</del>
 Možné podle potřeby doplnit do TS1
 - testovat funkčnost validací:
    - první sekce "Личные данные страхователя":  
