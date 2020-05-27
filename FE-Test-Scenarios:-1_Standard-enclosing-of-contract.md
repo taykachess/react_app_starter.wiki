@@ -8,7 +8,7 @@
     - 1, až do přesměrování na stránku platební brány je proces shodný TS 1, pouze na stránce platební brány dojde k zadání neplatného CVC kódu. Např. 111	
     - 2, klient musí být přesměrován na stránku typu final/fail
     - 3, zde klikne na «Оплата»
-    - 4, je přesměrován na okno typu checking
+    - 4, je přesměrován na okno typu checkout
 - **Testovací scénář 3:** okno typu SMS - prověřit opakované odeslání SMS kódu tlačítkem „Повторить“ [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/family/03-family-checking-request-new-sms.spec.js)
     - 1, klient dojde až do okna SMS analogicky TS1 
     - 2, klikne na tlačítko „Повторить“. Testovací EP by měl vygenerovat novou SMS s kódem spolu s vytvořením nového záznamu v DB ve stavu 3
