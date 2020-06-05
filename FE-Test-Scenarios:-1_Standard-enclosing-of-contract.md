@@ -1,23 +1,34 @@
 ## 1.	Standardní uzavření pojistky
+
 - **Testovací scénář 1:** Úspěšné uzavření pojistky přes /insurance/flat  /home /flat  /ourkidz  /cards /covid /goods
 [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/01-flat-successful-payment.spec.js "Flat") [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/ourKidz/01-ourKidz-successful-payment.spec.js "OurKidz") [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/home/01-home-successful-payment.spec.js "Home") [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/family/01-family-successful-payment.spec.js "Family") [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/cards/01-cards-successful-payment.spec.js "Cards")
     - Pro produkt flat se již realizuje v [#188](https://github.com/HCInsuranceServices/RU_ONLINE/issues/188)
     - Pro ostatní produkty v [#193](https://github.com/HCInsuranceServices/RU_ONLINE/issues/193)
     - ~~okno typu checking a použití edit (редактировать), po kterém proběhne návrat na checkout. Po přechodu na checkout následně nasimulovat zbytek procesu úspěšného uzavření viz TS1. [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/cards/01-cards-successful-payment.spec.js#L31)~~
+
 - **Testovací scénář 2:** chybně zadané údaje platební karty: [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/cards/02-cards-failed-payment.spec.js "Cards") [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/family/02-family-failed-payment.spec.js "Family") [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/home/02-home-failed-payment.spec.js "Home") [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/ourKidz/02-ourKidz-failed-payment.spec.js "OurKidz") [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/02-flat-failed-payment.spec.js "Flat")
     - 1, až do přesměrování na stránku platební brány je proces shodný TS 1, pouze na stránce platební brány dojde k zadání neplatného CVC kódu. Např. 111	
     - 2, klient musí být přesměrován na stránku typu final/fail
     - 3, zde klikne na «Оплата»
     - 4, je přesměrován na okno typu checkout
+
 - <del>**Testovací scénář 3:**~~ okno typu SMS - prověřit opakované odeslání SMS kódu tlačítkem „Повторить“ [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/family/03-family-checking-request-new-sms.spec.js)
     - 1, klient dojde až do okna SMS analogicky TS1 
     - 2, klikne na tlačítko „Повторить“. Testovací EP by měl vygenerovat novou SMS s kódem spolu s vytvořením nového záznamu v DB ve stavu 3
     - 3, SMS kód vyplní a následně by mělo dojít k přesměrování na platební bránu. Možné podle potřeby doplnit do TS1</del>
+
 - <del>**Testovací scénář 4:** okno typu SMS - prověřit kliknutí na “отменить“ [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/01-flat-successful-payment.spec.js#L58)
     - 1, klient dojde až do okna SMS analogicky TS1
     - 2, klikne na tlačítko “отменить“
     - 3, dojde k návratu na ckecking
     - 4, od tohoto kroku nasimulovat část procesu úspěšného zaplacení z TS1</del>
+
+**Testovací scénář 5:** 
+V závislosti na frekvenci placení v okně s popisem produktu prověřit v „checkout“ správné zobrazení textu s délkou pojištění a text checkboxu 
+- Stačí pouze na jednom z produktů, např. „flat“
+
+
+## 2. Validace:
 Možné podle potřeby doplnit do TS1
 - testovat funkčnost validací:
    - první sekce "Личные данные страхователя":  
