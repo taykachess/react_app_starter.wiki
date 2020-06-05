@@ -14,3 +14,16 @@
      a zobrazí je na záložce История продаж ; 
    - provede se odhlášení tlačítkem pro odhlášení v pravém horním rohu
    - následně se uživatel se přihlásí jako broker_kazan a uvede v polí číslo agenta 123, v poli filtru vymaže všechny datumy a spustí filtr - systém vrátí výslednou sadu jenom s tus_hcfbagentid = 123
+
+- **Testovací scénář 3** 
+Po vyplnění hodnoty do pole „Укажите табельный номер“, kliku «Применить» prověřit nedostupnost polí formuláře а tlačítek ve spodní části do doby než u některé z variant produktu kliknu na „Оформить“
+
+- **Testovací scénář 4** 
+Zobrazení odlišných tlačítek ve spodní části v závislosti na loginu:
+  - Pro „bankoffice“ tyto tlačítka: check-form, send-sms, register-payment a clear-form
+  - Pro „sovcombank“ tyto tlačítka: check-form, send-sms, generate-pdf a clear-form
+
+- **Testovací scénář 5** 
+Alternativní scénář k TS1 pro partnera/login „sovcombank“:
+  - Scénář se začne odlišovat po kliku na «подтвердить» a «подписать» kdy je třeba v tomto případě kliknout na «подготовить для печати»
+  - Následně je třeba prověřit, že se v novém tabu prohlížeče otevře PDF pojistka a v původním tabu se zobrazi success page 
