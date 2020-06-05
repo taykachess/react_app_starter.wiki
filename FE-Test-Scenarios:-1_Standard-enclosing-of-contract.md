@@ -37,4 +37,8 @@ Možné podle potřeby doplnit do TS1
 - prověření aktivnosti příznaku na shodnost adres pojistníka a pojištěného objektu    [screenshot](https://drive.google.com/open?id=1JVNgUC6G3jSYoQaCbFNlc7ESsmj8DHDt):
    - pro flat: pokud není v první adrese vyplněno číslo bytu, nesmí být příznak u druhé adresy aktivní [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/flat/03-flat-form-validations.spec.js#L93)
    - pro home: přesně naopak. příznak je aktivní pokud je pole s číslem bytu prázdné [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/home/03-home-form-validations.spec.js#L10)
+- zakázaná oblast pojištění:
+  - realizovat na produktu „home“
+  - po zadání adresy „630088, Новосибирская обл, г Новосибирск, ул Громова, д 1“ se musí zobrazit hláška „Мы сожалеем, но заключение договора страхования по указанному адресу на данный момент невозможно“
+
 
