@@ -23,9 +23,9 @@
     - 3, dojde k návratu na ckecking
     - 4, od tohoto kroku nasimulovat část procesu úspěšného zaplacení z TS1</del>
 
-**Testovací scénář 5:** 
+- **Testovací scénář 5:** 
 V závislosti na frekvenci placení v okně s popisem produktu prověřit v „checkout“ správné zobrazení textu s délkou pojištění a text checkboxu 
-- Stačí pouze na jednom z produktů, např. „flat“
+  - Stačí pouze na jednom z produktů, např. „flat“
 
 
 ## 2. Validace:
