@@ -51,3 +51,10 @@
 > knopka24
 
 > 3Zynl87x?J
+
+## Sales channel = 9-moneycare
+### Sales level
+- **14-moneycare**
+> moneycare
+
+> E$3R2vP6TQ
