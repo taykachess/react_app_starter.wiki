@@ -52,4 +52,43 @@ Možné podle potřeby doplnit do TS1
   - realizovat na produktu „home“
   - po zadání adresy „630088, Новосибирская обл, г Новосибирск, ул Громова, д 1“ se musí zobrazit hláška „Мы сожалеем, но заключение договора страхования по указанному адресу на данный момент невозможно“
 
+## 3.	Nastavení duration
+
+[[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/insurance/01-insurance-duration.spec.js)
+
+1. duration v URL pri produkte, kt. ma len 12-mes. variantu:<br />
+http://10.20.1.140/insurance/covid/checkout/?promocode=promohcfb1&duration=1<br />
+http://10.20.1.140/insurance/covid/checkout/?promocode=promohcfb1&duration=12<br />
+&ndash; vždy otevře 12-mes variantu, nespadne na variante co není nastavena
+
+2. prechod z fail URL na checkout pri ordri s 12-mes. duration a promokodom:<br />
+http://10.20.1.140/insurance/family/final/fail/8120011705?code=invalid_cvc&promocode=kaksvoim25<br />
+&ndash; na checkoutu bude v červeném rámečku ta varianta kterou klient chtěl zaplatit v order
+
+3. nastavenie duration na produktovej stranke z URL:<br />
+http://10.20.1.140/insurance/family?duration=12<br />
+http://10.20.1.140/insurance/flat?duration=1<br />
+&ndash; zobrazí stránku s duration dle url, parametr smaže z url
+
+4. nastavenie duration na checkout stranke z URL:<br />
+http://10.20.1.140/insurance/family/checkout?promocode=promohcfb1&duration=12<br />
+http://10.20.1.140/insurance/family/checkout?promocode=promohcfb1&duration=1<br />
+&ndash; duration nastavne dle hodnoty v url
+
+5. nastavenie default duration, hodnota ma byt 1 ak produkt taku option ma<br />
+http://10.20.1.140/insurance/flat
+
+6. nastavenie default duration, hodnota ma byt 12 ak produkt nema option s duration=1<br />
+http://10.20.1.140/insurance/goods?promocode=FreeShopping
+
+7. manualne nastavenie 12 mes. duration na produkte, prechod na checkout a zachovanie 12-mes. duration<br />
+http://10.20.1.140/insurance/family
+
+8. nastavenie duration na checkout stranke z URL s promokodom v URL:<br />
+http://10.20.1.140/insurance/cards/checkout?promocode=promohcfb1&duration=12
+
+9. Produkt jenom na promokod, ma jenom 12-mes variantu, prod stranka:<br />
+http://10.20.1.140/insurance/covid/?promocode=promohcfb1&duration=12<br />
+http://10.20.1.140/insurance/covid/?promocode=promohcfb1&duration=1<br />
+&ndash; vždy otevře 12-mes variantu, nespadne na variante co není nastavena.
 
