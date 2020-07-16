@@ -38,6 +38,8 @@
 
 > TTgQET5LyS
 
+_(Не используется, убрал настройку РД в t_sc_level_framecontr)_
+
 ## Sales channel = 7-iCenter
 ### Sales level
 - **12-iCenter**
