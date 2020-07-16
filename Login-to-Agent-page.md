@@ -44,6 +44,7 @@
 > icenter
 
 > !Dup8Yg1j90
+
 _(Не используется, убрал настройку РД в t_sc_level_framecontr)_
 
 ## Sales channel = 8-knopka24
