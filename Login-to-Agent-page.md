@@ -54,6 +54,8 @@ _(Не используется, убрал настройку РД в t_sc_leve
 
 > 3Zynl87x?J
 
+_(Не используется, убрал настройку РД в t_sc_level_framecontr)_
+
 ## Sales channel = 9-moneycare
 ### Sales level
 - **14-moneycare**
