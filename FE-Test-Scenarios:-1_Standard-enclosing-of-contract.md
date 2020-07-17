@@ -93,12 +93,10 @@ http://10.20.1.140/insurance/covid/?promocode=promohcfb1&duration=1<br />
 &ndash; vždy otevře 12-mes variantu, nespadne na variante co není nastavena.
 
 10. Na prod strance uživatel vloží promokod ručně, v url není ani promokod, ani duration.
-Očekaváné chování: systém zobrazí varianty produktu (tfr_id) s uvedeným promokodem (tpl_id), duration odpovídá nejmenší z nalezených.
-10.1
-produkt má varianty jenom na promokod
-http://10.20.1.140/insurance/covid
-10.2
-produkt má varianty i na promokod, i bez
+Očekaváné chování: systém zobrazí varianty produktu (tfr_id) s uvedeným promokodem (tpl_id), duration odpovídá nejmenší z nalezených.<br />
+    - 10.1 produkt má varianty jenom na promokod<br />
+http://10.20.1.140/insurance/covid<br />
+    - 10.2 produkt má varianty i na promokod, i bez<br />
 http://10.20.1.140/insurance/flat
 
 promokódy (platné 16.7.2020):
