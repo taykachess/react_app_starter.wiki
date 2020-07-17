@@ -97,8 +97,8 @@ Očekaváné chování: systém zobrazí varianty produktu (tfr_id) s uvedeným 
     - 10.1 produkt má varianty jenom na promokod<br />
 http://10.20.1.140/insurance/covid<br />
     - 10.2 produkt má varianty i na promokod, i bez<br />
-http://10.20.1.140/insurance/flat
+http://10.20.1.140/insurance/flat<br />
 
-promokódy (platné 16.7.2020):
-hcfb_podarok - nastavený na produkty flat, covid, duration jenom 12
-MFHCIPROMO10 - nastavený na flat, home, family, má různé duration.
+&ndash; promokódy (platné 16.7.2020):
+- hcfb_podarok - nastavený na produkty flat, covid, duration jenom 12
+- MFHCIPROMO10 - nastavený na flat, home, family, má různé duration.
