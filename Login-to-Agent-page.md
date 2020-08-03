@@ -31,14 +31,12 @@
 
 > !JHe649hrk73
 
-## Sales channel = 6-Smarter
+## Sales channel = 6-Sovcom
 ### Sales level
-- **11-Smarter**
-> smarter
+- **11-Sovcom**
+> Sovcom
 
-> TTgQET5LyS
-
-_(Не используется, убрал настройку РД в t_sc_level_framecontr)_
+> R6q46sU}AE
 
 ## Sales channel = 7-iCenter
 ### Sales level
