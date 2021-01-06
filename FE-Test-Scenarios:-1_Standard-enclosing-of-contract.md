@@ -100,6 +100,7 @@ http://10.20.1.140/insurance/covid<br />
 http://10.20.1.140/insurance/flat<br />
 
 11.  Otevření checkout bez promokodu v url ale s jiným parametrem (duration) (#434) <br />
+
     - 11.1 Otevře checkout s varianty na měsíc<br />
 http://10.20.1.140/insurance/family/checkout?duration=1 <br />
     - 11.2 Otevře checkout s varianty na rok<br />
