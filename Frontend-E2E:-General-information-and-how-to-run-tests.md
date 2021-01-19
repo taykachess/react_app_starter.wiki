@@ -42,7 +42,7 @@ Many tests share same functionality. Because of the reusability `frontend/cypres
 
 ## CI Integration
 
-TBD - will be integrated in docker image, tests are planned to be run on push to `dev` branch and reported as failed builds in case of failed test in the github commit detail
+Tests are run automatically on push to `fe-e2e` branch via github actions. Workflow file is located at `/.github/workflows/cypress-e2e.yml`. Test results are reported to slack `docker-watchtower` -> `e2e_hci_dev` channel.
 
 ## Useful links
 
