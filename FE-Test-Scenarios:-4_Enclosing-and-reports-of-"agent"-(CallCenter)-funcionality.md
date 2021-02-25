@@ -3,11 +3,13 @@
 -	pro uživatele `brokers_kazan` doplnit alternativní úspěšný scénář doplněný o proces vyplněný SMS kódu po kliknutí na „Подписать“ [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/agent/05-agent-register-flat-insurance-by-alternative-broker.spec.js)
 -	ověření správné verze poslední stránky:
       * pro uživatele `brokers_kazan` [Odkaz na obrázek](https://drive.google.com/open?id=13wqUV2o81Q0JvG_XXL1OHFd4UsELNYGM) [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/agent/05-agent-register-flat-insurance-by-alternative-broker.spec.js#L51)
-      
+-       pre produkt flat prejst uspesny scenar ak je zobrazeny blok pre poisteneho (clientisinsured), vyplnit nasledovne polia: `acellphone, abirthdate, aname, asurname, amiddlename, asex`
+
       * pro uživatele `insurweb` [Odkaz na obrázek](https://drive.google.com/open?id=1rB2nv4pExpSLSAGVpAiOtpYAoHIj9Po_) [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/agent/03-agent-register-flat-insurance.spec.js#L94)
 - testovat funkčnost validací:
     - po přihlášení, ještě před vyplněním čísla agenta, pokud kliknu u jedné z variant produktu na "Оформить", musí se zobrazit v horní části hlášení "Необходимо указать табельный номер" [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/agent/06-agent-validations.spec.js#L10)
     - otestovat validace form elementů pro produkt PET [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/agent/10-agent-form-validations.spec.js "Agent/Pet validations")
+    - není-li v bloku pojištěného (clientisinsured) nic vyplněno, kliknu na sumbit, zobrazí se validační hlášky pod poli: aname, asurname, abirthdate, asex, acellphone (agent flat `10-agent-form-validations.spec.js`)
 
 - **Testovací scénář 2** Filtr historie prodeje - záložka История продаж na stránce /agent [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/agent/07-agent-sales-filter.spec.js)
    - uživatel se přihlásí (libovolný login) a uvede v polí číslo agenta lfdfqjnxtn 
