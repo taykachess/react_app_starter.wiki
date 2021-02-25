@@ -8,7 +8,7 @@
     - po přihlášení, ještě před vyplněním čísla agenta, pokud kliknu u jedné z variant produktu na "Оформить", musí se zobrazit v horní části hlášení "Необходимо указать табельный номер" [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/agent/06-agent-validations.spec.js#L10)
     - otestovat validace form elementů pro produkt PET [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/agent/10-agent-form-validations.spec.js "Agent/Pet validations")
     - není-li v bloku pojištěného (clientisinsured) nic vyplněno, kliknu na sumbit, zobrazí se validační hlášky pod poli: aname, asurname, abirthdate, asex, acellphone (agent flat `10-agent-form-validations.spec.js`)
--	pre produkt flat prejst uspesny scenar ak je zobrazeny blok pre poisteneho (clientisinsured), vyplnit nasledovne polia: `acellphone, abirthdate, aname, asurname, amiddlename, asex`
+-	pre produkt flat prejst uspesny scenar ak je zobrazeny blok pre poisteneho (clientisinsured), vyplnit nasledovne polia: `acellphone, abirthdate, aname, asurname, amiddlename, asex` (`13-agent-register-flat-insurance-clientinsured.spec.js`)
 
 
 - **Testovací scénář 2** Filtr historie prodeje - záložka История продаж na stránce /agent [[code]](https://github.com/HCInsuranceServices/RU_ONLINE/blob/dev/frontend/cypress/integration/agent/07-agent-sales-filter.spec.js)
