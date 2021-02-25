@@ -51,6 +51,9 @@ Možné podle potřeby doplnit do TS1
 - zakázaná oblast pojištění:
   - realizovat na produktu „home“
   - po zadání adresy „630088, Новосибирская обл, г Новосибирск, ул Громова, д 1“ se musí zobrazit hláška „Мы сожалеем, но заключение договора страхования по указанному адресу на данный момент невозможно“
+- na checkout u flatu prověřit blok pojištěného: 
+  - že není-li v bloku pojištěného nic vyplněno (acellphone, abirthdate, inputaname), je nekativní submit button
+  - jsou-li vyplněna, že po kliku na submit vše projde
 
 ## 3.	Nastavení duration
 
