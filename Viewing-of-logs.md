@@ -1,4 +1,4 @@
-- logs from BE and partly from FE are saved on MW at l_log table
+- logs from BE and partly from FE are saved on MW at t_log table
 
       - log_cdt : date and time of insertion into the table
 
