@@ -3,6 +3,7 @@ https://drive.google.com/open?id=1phouLzDfc1l7c-oAOfRvktucboOrisml
 
 ## API documents
 https://app.swaggerhub.com/apis/HCAdvisoryServices6/Online_Insurance/1.1.1 --migration to new account soon
+
 account: petr.zadelak@embedit.cz , pass:7a1*5gFaMns
 ***
 ## Best2Pay - Cards for testing
