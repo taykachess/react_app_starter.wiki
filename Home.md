@@ -1,5 +1,5 @@
 ## Analytics documents, settings, accesibility parameters, test data
-https://drive.google.com/open?id=1phouLzDfc1l7c-oAOfRvktucboOrisml
+https://drive.google.com/drive/folders/1We0iLLR-UNz7gCTINT0SLpQ7BeNFsEb9
 
 ## API documents
 https://app.swaggerhub.com/apis/HCAdvisoryServices6/Online_Insurance/1.1.1 --migration to new account soon
