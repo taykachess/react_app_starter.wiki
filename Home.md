@@ -14,4 +14,4 @@ account: petr.zadelak@embedit.cz , pass:7a1*5gFaMns
 B2P test portal - https://test.best2pay.net/test/index
 > hcinsurance_wdg
 
-> 5UFAgqJ41
+> 5UFAgqJ5
