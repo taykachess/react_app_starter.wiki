@@ -62,3 +62,10 @@ _(Не используется, убрал настройку РД в t_sc_leve
 > moneycare
 
 > E$3R2vP6TQ
+
+## Sales channel = 12-brobrolab
+### Sales level
+- **17-Brobrolab**
+> Brobrolab
+
+> G$EHuqBz
