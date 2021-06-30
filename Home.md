@@ -12,6 +12,7 @@ account: HCSIS , pass:7a1*5gFaMns
 * 5570725111081379 05/2022 INTERNET EKVAYRING 415 с 3ds
 
 B2P test portal - https://test.best2pay.net/test/index
+Test account B2P - https://test.best2pay.net/new-office/
 > hcinsurance_wdg
 
 > 5UFAgqJ5
