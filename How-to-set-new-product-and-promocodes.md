@@ -1,0 +1,2 @@
+- script with SQL queries for a new product setup at MW
+[https://drive.google.com/file/d/1fLvUY4ip5pSqHs5fKTmU1cuqXsUOkPfZ/view?usp=sharing](https://drive.google.com/file/d/1fLvUY4ip5pSqHs5fKTmU1cuqXsUOkPfZ/view?usp=sharing)
