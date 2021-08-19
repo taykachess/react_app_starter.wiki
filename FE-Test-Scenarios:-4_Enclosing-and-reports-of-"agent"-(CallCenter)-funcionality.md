@@ -30,3 +30,14 @@ Zobrazení odlišných tlačítek ve spodní části v závislosti na loginu:
 Alternativní scénář k TS1 pro partnera/login „sovcombank“:
   - Scénář se začne odlišovat po kliku na «подтвердить» a «подписать» kdy je třeba v tomto případě kliknout na «подготовить для печати»
   - Následně je třeba prověřit, že se v novém tabu prohlížeče otevře PDF pojistka a v původním tabu se zobrazi success page 
+
+- **Testovací scénář 6** [[code]](https://github.com/HCISIS/RU_ONLINE/blob/dev/frontend/cypress/integration/agent/15-agent-premium-tariffs-calculation.spec.js)
+1. Otevřit střánku agenta pod kontom moneycare:
+2. Vyplnit agentId
+3. Vybrat "Страхование товара" (goods) a duration 12 měsicu (dle výsledku selectu)
+4. Vybrat možnost vypočetného produktu a kliknout na tlačítko "Оформить".
+5. Zpřistupni se pole "Страхавая сумма" (pojistná částka) pro vyplnění. Vyplnit a kliknout na tlačitko "рассчитать". Částka nesmi přesahovat nastavený limit: poslední sloupec z prvního selectu (Vyplnit např. částku 80000).
+6. Vyplnit údaje ve formuláři a potvrdit tlačitkem "Подтвердить".
+7. Zaktivni se tlačitko "Подписать". Klik na to tlačitko
+8. Zaktivni se tlačitko "Перейти к оплате". Klik na to tlačitko
+9. Otevře se finalni success stranka
