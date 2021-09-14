@@ -42,7 +42,21 @@
 
 =====
 
-## Test Scenario - 2 Jiné [link](https://github.com/HCISIS/RU_ONLINE/blob/dev/frontend/cypress/integration/forward/03-forward-successful-submit.other.spec.js)
+## Test Scenario - 2 Form validations and bussiness logic tests [link](https://github.com/HCISIS/RU_ONLINE/blob/dev/frontend/cypress/integration/forward/02-forward-form-validations-bussiness-logic.spec.js)
+
+1 shows error if customer types in short IMEI
+
+2 should show modal window in case of wrong IMEI
+
+3 shows error if customer is not older than 18 years
+
+4 shows error if customer fills in email in incorrect format
+
+5 shows correct blocks based on reason select box
+
+=====
+
+## Test Scenario - 3 Jiné [link](https://github.com/HCISIS/RU_ONLINE/blob/dev/frontend/cypress/integration/forward/03-forward-successful-submit.other.spec.js)
 
 1 Otevřit stránku Forwarda https://10.112.65.140/forward
 
