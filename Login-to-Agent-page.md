@@ -69,3 +69,10 @@ _(Не используется, убрал настройку РД в t_sc_leve
 > Brobrolab
 
 > G$EHuqBz
+
+## Sales channel = 13-baidina
+### Sales level
+- **18-baidina**
+> baidina
+
+> eoYE@bBB
