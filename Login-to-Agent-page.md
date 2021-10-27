@@ -17,7 +17,7 @@
 
 > !Ya01p10L08
 
-- **19-HCB-HCB-Pospartners**
+- **19-HCB-Pospartners**
 > pospartners
 
 > 8lbSgpSR
