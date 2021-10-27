@@ -17,6 +17,11 @@
 
 > !Ya01p10L08
 
+- **19-HCB-HCB-Pospartners**
+> pospartners
+
+> 8lbSgpSR
+
 ## Sales channel = 4-Brokers Kazan
 ### Sales level
 - **8-BrokersKazan**
