@@ -22,6 +22,11 @@
 
 > 8lbSgpSR
 
+- **HCB-BankCashiers**
+> cashier
+
+> P4zP@$nzAR
+
 ## Sales channel = 4-Brokers Kazan
 ### Sales level
 - **8-BrokersKazan**
