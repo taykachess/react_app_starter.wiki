@@ -50,3 +50,4 @@ Tests are run automatically on push to `fe-e2e` branch via github actions. Workf
 - Tests dashboard: [dashboard.cypress.io](https://dashboard.cypress.io) (request @zadelak for access)
 - Cypress plugins: [docs.cypress.io/plugins](https://docs.cypress.io/plugins/index.html)
 - CI Setup: [docs.cypress.io](https://docs.cypress.io/guides/guides/continuous-integration.html#Setting-up-CI)
+- The email for E2E tests can be used: likwizard@email.cz/Hcins_2121
