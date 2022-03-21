@@ -1,4 +1,5 @@
 **URL** - https://os-3455.homecredit.ru/agent
+Актуальные настройки логин / пароль сохранены на MW в **t_agent_account**
 
 ## Sales channel (t_sales_channel) = 2-HCB
 ### Sales level (t_sales_channel_level)
@@ -77,6 +78,7 @@ _(Не используется, убрал настройку РД в t_sc_leve
 > moneycare
 
 > E$3R2vP6TQ
+(Не используется, убрал настройку РД в t_sc_level_framecontr)
 
 ## Sales channel = 12-brobrolab
 ### Sales level
@@ -85,6 +87,8 @@ _(Не используется, убрал настройку РД в t_sc_leve
 
 > G$EHuqBz
 
+(Не используется, убрал настройку РД в t_sc_level_framecontr)
+
 ## Sales channel = 13-baidina
 ### Sales level
 - **18-baidina**
@@ -92,7 +96,11 @@ _(Не используется, убрал настройку РД в t_sc_leve
 
 > eoYE@bBB
 
+(Не используется, убрал настройку РД в t_sc_level_framecontr)
+
 - **20-mart**
 > mart
 
 > lu6Qpf5lNY
+
+(Не используется, убрал настройку РД в t_sc_level_framecontr)
