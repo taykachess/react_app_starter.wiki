@@ -1,6 +1,11 @@
 ## Analytics documents, settings, accesibility parameters, test data
 https://drive.google.com/drive/folders/1We0iLLR-UNz7gCTINT0SLpQ7BeNFsEb9
 
+## FE Storybook
+http://10.112.65.140/storybook
+
+realizován v HRO-50
+
 ## API documentation
 https://app.swaggerhub.com/apis/HCAdvisoryServices6/Online_Insurance/1.1.1 --migration to new account soon
 
