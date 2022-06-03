@@ -12,9 +12,9 @@ https://app.swaggerhub.com/apis/HCAdvisoryServices6/Online_Insurance/1.1.1 --mig
 account: HCSIS , pass:7a1*5gFaMns
 ***
 ## Best2Pay - Cards for testing
-* 2200200111114591 05/2022 INTERNET EKVAYRING 426
-* 4809388889655340 05/2022 INTERNET EKVAYRING 195
-* 5570725111081379 05/2022 INTERNET EKVAYRING 415 с 3ds
+* 4809388886227309 02/23 856
+* 2200200111114195 02/23 791
+* 5570729293372754 02/23 123
 
 B2P test portal - https://test.best2pay.net/test/index
 Test account B2P - https://test.best2pay.net/new-office/
