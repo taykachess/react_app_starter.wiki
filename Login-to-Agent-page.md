@@ -46,7 +46,7 @@
 - **10-Sovcombank**
 > sovcombank
 
-> !JHe649hrk73
+> Q@Nbm8oNlE
 
 ## Sales channel = 6-Sovcom
 ### Sales level
