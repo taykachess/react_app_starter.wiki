@@ -20,7 +20,7 @@ B2P test portal - https://test.best2pay.net/test/index
 Test account B2P - https://test.best2pay.net/new-office/
 > hcinsurance_wdg
 
-> 5UFAgqJ72
+> 5UFAgqJ73
 
 ### Gmail test accounts:
  e-mails testy.hcins and client.hcins@gmail.com, same gmail account password: hcins1234 , recovery info: muž , dat. nar.:1.1.1986
