@@ -24,3 +24,6 @@ Test account B2P - https://test.best2pay.net/new-office/
 
 ### Gmail test accounts:
  e-mails testy.hcins and client.hcins@gmail.com, same gmail account password: hcins1234 , recovery info: muž , dat. nar.:1.1.1986
+
+### Other:
+-SMS: na RU Online není k 10/2022 žádné omezení na odesílání SMS na testovací číslo 903 517 25 76 
