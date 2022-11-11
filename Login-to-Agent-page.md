@@ -105,3 +105,10 @@ _(Не используется, убрал настройку РД в t_sc_leve
 > lu6Qpf5lNY
 
 (Не используется, убрал настройку РД в t_sc_level_framecontr)
+
+## Sales channel = 14-Lockobank
+### Sales level
+- **23-Lockobank**
+> lockobank
+
+> gbX9dy4%cG
