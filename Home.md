@@ -1,5 +1,5 @@
 ## Analytics documents, settings, accesibility parameters, test data
-https://drive.google.com/drive/folders/1We0iLLR-UNz7gCTINT0SLpQ7BeNFsEb9
+\HCI.SIS - Dokumenty\Work\Zahranicni projekty\RU_KZ-Online-docs
 
 ## FE Storybook
 http://10.112.65.140/storybook
