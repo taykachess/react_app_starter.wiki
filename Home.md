@@ -2,7 +2,7 @@
 \HCI.SIS - Dokumenty\Work\Zahranicni projekty\RU_KZ-Online-docs
 
 ## FE Storybook
-http://10.112.65.140/storybook
+http://10.20.1.140/storybook
 
 realizován v HRO-50
 
