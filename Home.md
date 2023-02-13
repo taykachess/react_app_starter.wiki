@@ -29,4 +29,4 @@ testy.hcins and client.hcins@gmail.com
 both account has same password: hcins1234 , recovery info: muž , dat. nar.:1.1.1986
 
 ### Other:
--SMS: na RU Online není k 10/2022 žádné omezení na odesílání SMS na testovací číslo 903 517 25 76 
+-SMS: there are no restrictions for sending SMS to the test number 903 517 25 76 
