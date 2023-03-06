@@ -36,6 +36,6 @@ http://10.20.1.140/storybook
 * Gmail test accounts:
     testy.hcins and client.hcins@gmail.com
 
-    both account has same password: hcins1234 , recovery info: muž , dat. nar.:1.1.1986
+    both account has same password: hcins1234 , recovery info: muž , date of birth.:1.1.1986
 
 * SMS: there are no restrictions for sending SMS to the test number 903 517 25 76 
