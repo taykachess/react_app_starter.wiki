@@ -1,5 +1,5 @@
 ## Infrastructure of both systems/projects together (CLP + ONLINE)
-
+https://github.com/HCISIS/RU_ONLINE/blob/master/doc/architecture.pdf
 
 ## ONLINE 
 ### Frontend
