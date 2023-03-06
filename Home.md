@@ -14,6 +14,15 @@ http://10.20.1.140/storybook
 ### Backend
 * README+API+DB scheme https://github.com/HCISIS/RU_ONLINE#readme
 
+### Backend MW
+* README+API+services https://github.com/HCISIS/RU_ONLINE/blob/master/backend-mw/doc/backend-mw.md
+
+### MiddleWare
+* README+API+services https://github.com/HCISIS/Online-MW-RU/blob/master/doc/online-mw.md
+
+### xPN BE
+* README+services https://github.com/HCISIS/xPN-BE-RU/blob/master/doc/xpn-be.md
+
 ### Other:
 * Best2Pay 
    - Cards for testing
