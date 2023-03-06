@@ -1,7 +1,8 @@
-## Analytics documents, settings, accesibility parameters, test data
-\HCI.SIS - Dokumenty\Work\Zahranicni projekty\RU_KZ-Online-docs
+## Infrastructure of both projects together (CLP + ONLINE)
 
-## FE Storybook
+
+## ONLINE 
+### ## ## FE Storybook
 http://10.20.1.140/storybook
 
 realizován v HRO-50
