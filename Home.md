@@ -1,5 +1,6 @@
-## Infrastructure of both systems/projects together (CLP + ONLINE)
+## Infrastructure of both systems/projects together (CLP + ONLINE) for preprod and prod environments
 https://github.com/HCISIS/RU_ONLINE/blob/master/doc/architecture.pdf
+
 
 ## ONLINE 
 ### Frontend
