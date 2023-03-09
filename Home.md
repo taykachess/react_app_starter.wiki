@@ -24,6 +24,9 @@ http://10.20.1.140/storybook
 ### xPN BE
 * README+services https://github.com/HCISIS/xPN-BE-RU/blob/master/doc/xpn-be.md
 
+### Data Model
+https://docs.google.com/spreadsheets/d/1AiXfE2E21r8eVWfoZPv7njW5krkm16M7/edit?usp=share_link&ouid=113964846863377808862&rtpof=true&sd=true
+
 ### Other:
 * Best2Pay 
    - Cards for testing
